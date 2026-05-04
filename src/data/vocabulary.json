@@ -1,0 +1,488 @@
+[
+  {
+    "id": "U1_1",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Animals",
+    "word": "camel",
+    "ipa": "/ˈkæml/",
+    "meaning": "lạc đà"
+  },
+  {
+    "id": "U1_2",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Animals",
+    "word": "horse",
+    "ipa": "/hɔːs/",
+    "meaning": "ngựa"
+  },
+  {
+    "id": "U1_3",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Animals",
+    "word": "hippo",
+    "ipa": "/ˈhɪpəʊ/",
+    "meaning": "hà mã"
+  },
+  {
+    "id": "U1_4",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Animals",
+    "word": "monkey",
+    "ipa": "/ˈmʌŋki/",
+    "meaning": "khỉ"
+  },
+  {
+    "id": "U1_5",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Animals",
+    "word": "lion",
+    "ipa": "/ˈlaɪən/",
+    "meaning": "sư tử"
+  },
+  {
+    "id": "U1_6",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Animals",
+    "word": "tiger",
+    "ipa": "/ˈtaɪɡə/",
+    "meaning": "hổ"
+  },
+  {
+    "id": "U1_7",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Animals",
+    "word": "zebra",
+    "ipa": "/ˈzebrə/",
+    "meaning": "ngựa vằn"
+  },
+  {
+    "id": "U1_8",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Animals",
+    "word": "giraffe",
+    "ipa": "/dʒəˈrɑːf/",
+    "meaning": "hươu cao cổ"
+  },
+  {
+    "id": "U1_9",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Animals",
+    "word": "elephant",
+    "ipa": "/ˈelɪfənt/",
+    "meaning": "voi"
+  },
+  {
+    "id": "U1_10",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Animals",
+    "word": "snake",
+    "ipa": "/sneɪk/",
+    "meaning": "rắn"
+  },
+  {
+    "id": "U1_11",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Animal parts",
+    "word": "wing",
+    "ipa": "/wɪŋ/",
+    "meaning": "cánh"
+  },
+  {
+    "id": "U1_12",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Animal parts",
+    "word": "tail",
+    "ipa": "/teɪl/",
+    "meaning": "đuôi"
+  },
+  {
+    "id": "U1_13",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Animal parts",
+    "word": "fin",
+    "ipa": "/fɪn/",
+    "meaning": "vây"
+  },
+  {
+    "id": "U1_14",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Animal parts",
+    "word": "fur",
+    "ipa": "/fɜːr/",
+    "meaning": "lông"
+  },
+  {
+    "id": "U1_15",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Adjectives",
+    "word": "friendly",
+    "ipa": "/ˈfrendli/",
+    "meaning": "thân thiện"
+  },
+  {
+    "id": "U1_16",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Adjectives",
+    "word": "scary",
+    "ipa": "/ˈskeəri/",
+    "meaning": "đáng sợ"
+  },
+  {
+    "id": "U1_17",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Adjectives",
+    "word": "fast",
+    "ipa": "/fɑːst/",
+    "meaning": "nhanh"
+  },
+  {
+    "id": "U1_18",
+    "unit": "Unit 1",
+    "unit_order": 1,
+    "topic": "Adjectives",
+    "word": "slow",
+    "ipa": "/sləʊ/",
+    "meaning": "chậm"
+  },
+  {
+    "id": "U2_1",
+    "unit": "Unit 2",
+    "unit_order": 2,
+    "topic": "House",
+    "word": "house",
+    "ipa": "/haʊs/",
+    "meaning": "ngôi nhà"
+  },
+  {
+    "id": "U2_2",
+    "unit": "Unit 2",
+    "unit_order": 2,
+    "topic": "House",
+    "word": "apartment",
+    "ipa": "/əˈpɑːtmənt/",
+    "meaning": "căn hộ"
+  },
+  {
+    "id": "U2_3",
+    "unit": "Unit 2",
+    "unit_order": 2,
+    "topic": "Rooms",
+    "word": "living room",
+    "ipa": "/ˈlɪvɪŋ ruːm/",
+    "meaning": "phòng khách"
+  },
+  {
+    "id": "U2_4",
+    "unit": "Unit 2",
+    "unit_order": 2,
+    "topic": "Rooms",
+    "word": "bedroom",
+    "ipa": "/ˈbedruːm/",
+    "meaning": "phòng ngủ"
+  },
+  {
+    "id": "U2_5",
+    "unit": "Unit 2",
+    "unit_order": 2,
+    "topic": "Rooms",
+    "word": "kitchen",
+    "ipa": "/ˈkɪtʃɪn/",
+    "meaning": "nhà bếp"
+  },
+  {
+    "id": "U2_6",
+    "unit": "Unit 2",
+    "unit_order": 2,
+    "topic": "Rooms",
+    "word": "bathroom",
+    "ipa": "/ˈbɑːθruːm/",
+    "meaning": "phòng tắm"
+  },
+  {
+    "id": "U2_7",
+    "unit": "Unit 2",
+    "unit_order": 2,
+    "topic": "Furniture",
+    "word": "sofa",
+    "ipa": "/ˈsəʊfə/",
+    "meaning": "ghế sofa"
+  },
+  {
+    "id": "U2_8",
+    "unit": "Unit 2",
+    "unit_order": 2,
+    "topic": "Furniture",
+    "word": "table",
+    "ipa": "/ˈteɪbl/",
+    "meaning": "bàn"
+  },
+  {
+    "id": "U2_9",
+    "unit": "Unit 2",
+    "unit_order": 2,
+    "topic": "Furniture",
+    "word": "chair",
+    "ipa": "/tʃeə/",
+    "meaning": "ghế"
+  },
+  {
+    "id": "U2_10",
+    "unit": "Unit 2",
+    "unit_order": 2,
+    "topic": "Furniture",
+    "word": "bed",
+    "ipa": "/bed/",
+    "meaning": "giường"
+  },
+  {
+    "id": "U2_11",
+    "unit": "Unit 2",
+    "unit_order": 2,
+    "topic": "Furniture",
+    "word": "lamp",
+    "ipa": "/læmp/",
+    "meaning": "đèn"
+  },
+  {
+    "id": "U2_12",
+    "unit": "Unit 2",
+    "unit_order": 2,
+    "topic": "Furniture",
+    "word": "TV",
+    "ipa": "/ˌtiːˈviː/",
+    "meaning": "tivi"
+  },
+  {
+    "id": "U3_1",
+    "unit": "Unit 3",
+    "unit_order": 3,
+    "topic": "School",
+    "word": "classroom",
+    "ipa": "/ˈklɑːsruːm/",
+    "meaning": "lớp học"
+  },
+  {
+    "id": "U3_2",
+    "unit": "Unit 3",
+    "unit_order": 3,
+    "topic": "School",
+    "word": "teacher",
+    "ipa": "/ˈtiːtʃə/",
+    "meaning": "giáo viên"
+  },
+  {
+    "id": "U3_3",
+    "unit": "Unit 3",
+    "unit_order": 3,
+    "topic": "School",
+    "word": "student",
+    "ipa": "/ˈstjuːdənt/",
+    "meaning": "học sinh"
+  },
+  {
+    "id": "U3_4",
+    "unit": "Unit 3",
+    "unit_order": 3,
+    "topic": "School",
+    "word": "library",
+    "ipa": "/ˈlaɪbrəri/",
+    "meaning": "thư viện"
+  },
+  {
+    "id": "U3_5",
+    "unit": "Unit 3",
+    "unit_order": 3,
+    "topic": "School",
+    "word": "playground",
+    "ipa": "/ˈpleɪɡraʊnd/",
+    "meaning": "sân chơi"
+  },
+  {
+    "id": "U3_6",
+    "unit": "Unit 3",
+    "unit_order": 3,
+    "topic": "Subjects",
+    "word": "math",
+    "ipa": "/mæθ/",
+    "meaning": "toán"
+  },
+  {
+    "id": "U3_7",
+    "unit": "Unit 3",
+    "unit_order": 3,
+    "topic": "Subjects",
+    "word": "English",
+    "ipa": "/ˈɪŋɡlɪʃ/",
+    "meaning": "tiếng Anh"
+  },
+  {
+    "id": "U3_8",
+    "unit": "Unit 3",
+    "unit_order": 3,
+    "topic": "Subjects",
+    "word": "science",
+    "ipa": "/ˈsaɪəns/",
+    "meaning": "khoa học"
+  },
+  {
+    "id": "U3_9",
+    "unit": "Unit 3",
+    "unit_order": 3,
+    "topic": "Objects",
+    "word": "book",
+    "ipa": "/bʊk/",
+    "meaning": "sách"
+  },
+  {
+    "id": "U3_10",
+    "unit": "Unit 3",
+    "unit_order": 3,
+    "topic": "Objects",
+    "word": "pen",
+    "ipa": "/pen/",
+    "meaning": "bút"
+  },
+  {
+    "id": "U3_11",
+    "unit": "Unit 3",
+    "unit_order": 3,
+    "topic": "Objects",
+    "word": "pencil",
+    "ipa": "/ˈpensl/",
+    "meaning": "bút chì"
+  },
+  {
+    "id": "U3_12",
+    "unit": "Unit 3",
+    "unit_order": 3,
+    "topic": "Objects",
+    "word": "bag",
+    "ipa": "/bæɡ/",
+    "meaning": "cặp"
+  },
+  {
+    "id": "U4_1",
+    "unit": "Unit 4",
+    "unit_order": 4,
+    "topic": "Food",
+    "word": "rice",
+    "ipa": "/raɪs/",
+    "meaning": "cơm"
+  },
+  {
+    "id": "U4_2",
+    "unit": "Unit 4",
+    "unit_order": 4,
+    "topic": "Food",
+    "word": "bread",
+    "ipa": "/bred/",
+    "meaning": "bánh mì"
+  },
+  {
+    "id": "U4_3",
+    "unit": "Unit 4",
+    "unit_order": 4,
+    "topic": "Food",
+    "word": "noodles",
+    "ipa": "/ˈnuːdlz/",
+    "meaning": "mì"
+  },
+  {
+    "id": "U4_4",
+    "unit": "Unit 4",
+    "unit_order": 4,
+    "topic": "Food",
+    "word": "chicken",
+    "ipa": "/ˈtʃɪkɪn/",
+    "meaning": "thịt gà"
+  },
+  {
+    "id": "U4_5",
+    "unit": "Unit 4",
+    "unit_order": 4,
+    "topic": "Food",
+    "word": "fish",
+    "ipa": "/fɪʃ/",
+    "meaning": "cá"
+  },
+  {
+    "id": "U4_6",
+    "unit": "Unit 4",
+    "unit_order": 4,
+    "topic": "Food",
+    "word": "beef",
+    "ipa": "/biːf/",
+    "meaning": "thịt bò"
+  },
+  {
+    "id": "U4_7",
+    "unit": "Unit 4",
+    "unit_order": 4,
+    "topic": "Food",
+    "word": "egg",
+    "ipa": "/eɡ/",
+    "meaning": "trứng"
+  },
+  {
+    "id": "U4_8",
+    "unit": "Unit 4",
+    "unit_order": 4,
+    "topic": "Food",
+    "word": "milk",
+    "ipa": "/mɪlk/",
+    "meaning": "sữa"
+  },
+  {
+    "id": "U4_9",
+    "unit": "Unit 4",
+    "unit_order": 4,
+    "topic": "Food",
+    "word": "juice",
+    "ipa": "/dʒuːs/",
+    "meaning": "nước ép"
+  },
+  {
+    "id": "U4_10",
+    "unit": "Unit 4",
+    "unit_order": 4,
+    "topic": "Food",
+    "word": "water",
+    "ipa": "/ˈwɔːtə/",
+    "meaning": "nước"
+  },
+  {
+    "id": "U4_11",
+    "unit": "Unit 4",
+    "unit_order": 4,
+    "topic": "Food",
+    "word": "apple",
+    "ipa": "/ˈæpl/",
+    "meaning": "táo"
+  },
+  {
+    "id": "U4_12",
+    "unit": "Unit 4",
+    "unit_order": 4,
+    "topic": "Food",
+    "word": "banana",
+    "ipa": "/bəˈnɑːnə/",
+    "meaning": "chuối"
+  }
+]

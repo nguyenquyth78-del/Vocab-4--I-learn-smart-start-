@@ -1,0 +1,12 @@
+{
+  "name": "Vocab 4 – I Learn Smart Start",
+  "description": "A modern, child-friendly Grade 4 English vocabulary learning app with AI assistant and interactive quizzes.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI-powered language tutor",
+    "Interactive vocabulary quizzes",
+    "Pronunciation guides"
+  ]
+}
